@@ -1,0 +1,583 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>HealthConnect Doctor - Live Demo</title>
+  <link rel="stylesheet" href="styles.css?v=2">
+  <link href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css" rel="stylesheet">
+</head>
+
+<body>
+
+  <!-- NAV -->
+  <nav>
+    <div class="nav-logo">
+      <img src="vkp-logo.png?v=1" alt="VKP Logo" style="height: 60px; margin-right: 12px; object-fit: contain;">
+      <span>HealthConnect <span style="font-weight:400;">Doctor</span></span>
+    </div>
+    <div class="nav-links">
+      <a href="#features">Features</a>
+      <a href="#flow">Doctor Journey</a>
+      <a href="#demo">Live Demo</a>
+    </div>
+    <button class="nav-badge" onclick="document.querySelector('#demo').scrollIntoView({behavior: 'smooth'})">Try Doctor
+      Portal</button>
+  </nav>
+
+  <!-- HERO -->
+  <section id="hero">
+    <div class="hero-inner">
+      <div class="hero-text">
+        <h1>Transforming Rural Care for <span>Verified Physicians</span></h1>
+        <p class="tagline">A Next-Gen Telemedicine Dashboard by VKP Groups</p>
+        <p>Providing doctors with real-time AI triage summaries, HD video consultations, and instant digital
+          prescriptions to serve patients efficiently.</p>
+
+        <div class="hero-badges">
+          <div class="badge-pill"><i class="fa-solid fa-shield-halved"></i> HIPAA Compliant</div>
+          <div class="badge-pill"><i class="fa-solid fa-robot"></i> Gemini AI Analysis</div>
+          <div class="badge-pill"><i class="fa-solid fa-fingerprint"></i> Biometric Security</div>
+        </div>
+
+        <div class="hero-cta">
+          <button class="btn-white" onclick="document.querySelector('#demo').scrollIntoView({behavior: 'smooth'})">Live
+            App Demo</button>
+          <button class="btn-ghost">View Features</button>
+        </div>
+
+      </div>
+
+      <div class="phone-mockup">
+        <div class="phone-frame">
+          <div class="phone-notch"></div>
+          <div class="phone-screen">
+            <div class="screen-splash" style="background:#0D47A1;">
+              <div class="splash-logo" style="color:#0D47A1;"><i class="fa-solid fa-user-doctor"></i></div>
+              <h2>HealthConnect Doc</h2>
+              <p>Secure Medical Portal</p>
+              <div class="dots">
+                <div class="dot"></div>
+                <div class="dot"></div>
+                <div class="dot"></div>
+              </div>
+            </div>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- FEATURES -->
+  <section id="features">
+    <div class="section-inner">
+      <span class="section-label">Doctor Capabilities</span>
+      <h2 class="section-title">Why HealthConnect Doctor?</h2>
+      <p class="section-sub">A streamlined workflow designed specifically for high-efficiency rural telemedicine.</p>
+
+      <div class="features-grid">
+        <div class="feature-card">
+          <div class="feature-icon" style="background: rgba(46, 125, 50, 0.1); color: var(--safe);"><i
+              class="fa-solid fa-robot"></i></div>
+          <h3>AI Assisted Triage</h3>
+          <p>Gemini AI translates patient symptoms from local languages into structured medical summaries and risk
+            assessments.</p>
+        </div>
+        <div class="feature-card">
+          <div class="feature-icon" style="background: rgba(21, 101, 192, 0.1); color: var(--primary);"><i
+              class="fa-solid fa-users"></i></div>
+          <h3>Urgency-Based Queue</h3>
+          <p>Patients are automatically prioritized based on their symptom severity and wait time.</p>
+        </div>
+        <div class="feature-card">
+          <div class="feature-icon" style="background: rgba(245, 127, 23, 0.1); color: var(--warning);"><i
+              class="fa-solid fa-file-prescription"></i></div>
+          <h3>Instant E-Prescription</h3>
+          <p>Generate digital prescriptions rapidly with multi-dosage tracking, sent directly to patient's phone.</p>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- FLOW SECTION -->
+  <section id="flow">
+    <div class="section-inner">
+      <span class="section-label">Daily Workflow</span>
+      <h2 class="section-title">Seamless 4-Step Process</h2>
+
+      <div class="flow-steps">
+        <div class="flow-step">
+          <div class="flow-num">1</div>
+          <div class="fi">🔐</div>
+          <h4>Secure Authentication</h4>
+          <p>MFA login with Mobile OTP and Biometric validation.</p>
+        </div>
+        <div class="flow-step">
+          <div class="flow-num">2</div>
+          <div class="fi">📊</div>
+          <h4>Review AI Summary</h4>
+          <p>Check the patient's translated symptoms and AI risk assessment.</p>
+        </div>
+        <div class="flow-step">
+          <div class="flow-num">3</div>
+          <div class="fi">🎥</div>
+          <h4>Video Consultation</h4>
+          <p>Conduct secure low-bandwidth Agora video calls.</p>
+        </div>
+        <div class="flow-step">
+          <div class="flow-num">4</div>
+          <div class="fi">📋</div>
+          <h4>Issue Digital Rx</h4>
+          <p>Submit digital Rx instantly via SMS or app notification.</p>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- INTERACTIVE DEMO -->
+  <section id="demo">
+    <div class="section-inner">
+      <div class="demo-container">
+
+        <div class="demo-controls">
+          <span class="section-label">Live App Demo</span>
+          <h3>Try the Doctor App</h3>
+          <p>Interact with the live simulator to experience the powerful dashboard used by our verified physicians.</p>
+
+          <div class="screen-btns">
+            <button class="screen-btn" data-screen="language">
+              <div class="sb-icon">🌐</div>
+              <div>
+                <div class="sb-name">Language</div>
+                <div class="sb-desc">App Localization</div>
+              </div>
+            </button>
+            <button class="screen-btn" data-screen="login">
+              <div class="sb-icon">🔐</div>
+              <div>
+                <div class="sb-name">Doctor Login</div>
+                <div class="sb-desc">Secure OTP Authentication</div>
+              </div>
+            </button>
+            <button class="screen-btn" data-screen="home">
+              <div class="sb-icon">🏠</div>
+              <div>
+                <div class="sb-name">Doctor Dashboard</div>
+                <div class="sb-desc">Patient queue and triage</div>
+              </div>
+            </button>
+            <button class="screen-btn" data-screen="patient">
+              <div class="sb-icon">🤖</div>
+              <div>
+                <div class="sb-name">Patient Profile & AI</div>
+                <div class="sb-desc">Gemini Analysis & Risk summary</div>
+              </div>
+            </button>
+            <button class="screen-btn" data-screen="call">
+              <div class="sb-icon">📹</div>
+              <div>
+                <div class="sb-name">Video Call</div>
+                <div class="sb-desc">Live Agora RTC integration</div>
+              </div>
+            </button>
+            <button class="screen-btn" data-screen="prescription">
+              <div class="sb-icon">💊</div>
+              <div>
+                <div class="sb-name">Digital Prescription</div>
+                <div class="sb-desc">E-Rx creation module</div>
+              </div>
+            </button>
+          </div>
+        </div>
+
+        <div class="demo-phone">
+          <div class="demo-frame">
+
+            <!-- SCREEN: LANGUAGE -->
+            <div id="screen-language" class="demo-screen active" style="align-items: center; justify-content: center;">
+              <div class="lang-header">
+                <div class="lang-icon">🌐</div>
+                <h3>Choose Language</h3>
+                <p>अपनी भाषा चुनें</p>
+              </div>
+              <div class="lang-grid">
+                <div class="lang-card" data-code="en">
+                  <div class="flag">🇺🇸</div>
+                  <div class="native">English</div>
+                  <div class="english">Default</div>
+                </div>
+                <div class="lang-card" data-code="hi">
+                  <div class="flag">🇮🇳</div>
+                  <div class="native">हिन्दी</div>
+                  <div class="english">Hindi</div>
+                </div>
+                <div class="lang-card" data-code="ta">
+                  <div class="flag">🇮🇳</div>
+                  <div class="native">தமிழ்</div>
+                  <div class="english">Tamil</div>
+                </div>
+                <div class="lang-card" data-code="te">
+                  <div class="flag">🇮🇳</div>
+                  <div class="native">తెలుగు</div>
+                  <div class="english">Telugu</div>
+                </div>
+                <div class="lang-card" data-code="mr">
+                  <div class="flag">🇮🇳</div>
+                  <div class="native">मराठी</div>
+                  <div class="english">Marathi</div>
+                </div>
+                <div class="lang-card" data-code="bn">
+                  <div class="flag">🇮🇳</div>
+                  <div class="native">বাংলা</div>
+                  <div class="english">Bengali</div>
+                </div>
+                <div class="lang-card" data-code="kn">
+                  <div class="flag">🇮🇳</div>
+                  <div class="native">ಕನ್ನಡ</div>
+                  <div class="english">Kannada</div>
+                </div>
+                <div class="lang-card" data-code="ml">
+                  <div class="flag">🇮🇳</div>
+                  <div class="native">മലയാളം</div>
+                  <div class="english">Malayalam</div>
+                </div>
+              </div>
+            </div>
+
+            <!-- SCREEN: LOGIN -->
+            <div id="screen-login" class="demo-screen">
+              <div class="login-header">
+                <div class="login-logo" style="background:transparent; border:none; width:64px; height:64px;"><img
+                    src="vkp-logo.png" alt="VKP Logo"
+                    style="width:100%; height:100%; object-fit:contain; border-radius:8px;"></div>
+                <h3 id="trans-login-title">Doctor Login</h3>
+                <p id="trans-login-sub">Welcome back, securely access your dashboard</p>
+              </div>
+              <div class="login-card" style="margin-top:16px;">
+                <label id="trans-ph-lbl" class="input-label">📱 Registered Phone Number</label>
+                <input type="tel" id="doc-phone-input" class="phone-input" placeholder="9876543210" value="9876543210"
+                  maxlength="10">
+
+                <div id="doc-otp-row" class="otp-row">
+                  <label class="input-label">🔒 Enter OTP</label>
+                  <input type="text" id="doc-otp-input" class="otp-input" placeholder="••••••" maxlength="6">
+                </div>
+
+                <button id="doc-login-btn" class="btn-primary">Send OTP</button>
+                <button class="demo-skip"
+                  style="width:100%; border:none; background:transparent; font-size:12px; margin-top:20px; font-weight:700; color:var(--text-hint);"><i
+                    class="fa-solid fa-fingerprint"></i> Login with Biometrics</button>
+              </div>
+            </div>
+
+            <!-- SCREEN: DASHBOARD -->
+            <div id="screen-home" class="demo-screen" style="background: var(--bg); padding:0; overflow-y:auto;">
+              <div class="doc-header shadow-sm"
+                style="background:#fff; padding:20px 16px 12px; border-bottom:1px solid var(--divider);">
+                <div style="display:flex; justify-content:space-between; align-items:center;">
+                  <div style="display:flex; align-items:center; gap:12px;">
+                    <div
+                      style="width:40px; height:40px; background:#0D47A1; color:#fff; border-radius:50%; display:flex; align-items:center; justify-content:center; font-weight:800; font-size:14px;">
+                      DR</div>
+                    <div>
+                      <div style="font-size:14px; font-weight:800;">Dr. Rahul Mehta</div>
+                      <div style="font-size:11px; color:var(--text-secondary);">General Physician · ONLINE <div
+                          style="display:inline-block; width:8px; height:8px; background:var(--safe); border-radius:50%; margin-left:4px;">
+                        </div>
+                      </div>
+                    </div>
+                  </div>
+                  <i class="fa-regular fa-bell" style="font-size:18px; color:var(--text-secondary);"></i>
+                </div>
+              </div>
+
+              <div style="padding: 16px; padding-bottom:30px;">
+                <!-- Stats -->
+                <div style="display:flex; gap:10px; margin-bottom:16px;">
+                  <div
+                    style="flex:1; background:#fff; padding:12px; border-radius:12px; box-shadow:0 2px 8px var(--shadow); border-top:3px solid var(--safe); text-align:center;">
+                    <div style="font-size:20px; font-weight:800; color:var(--text-primary);">24</div>
+                    <div style="font-size:10px; font-weight:700; color:var(--text-secondary);">PATIENTS</div>
+                  </div>
+                  <div
+                    style="flex:1; background:#fff; padding:12px; border-radius:12px; box-shadow:0 2px 8px var(--shadow); border-top:3px solid var(--primary); text-align:center;">
+                    <div style="font-size:20px; font-weight:800; color:var(--text-primary);">8</div>
+                    <div style="font-size:10px; font-weight:700; color:var(--text-secondary);">APPT REM.</div>
+                  </div>
+                </div>
+
+                <!-- Emergency Banner -->
+                <div style="display:flex; justify-content:space-between; margin-bottom:8px;">
+                  <h4 style="font-size:13px; font-weight:800;">🚨 Emergencies</h4>
+                  <span
+                    style="background:var(--emergency-bg); color:#fff; font-size:9px; padding:2px 6px; border-radius:10px; font-weight:700;">1
+                    CRITICAL</span>
+                </div>
+                <div
+                  style="background:#FFEBEE; border:1px solid #E53935; border-radius:12px; padding:12px; margin-bottom:20px;">
+                  <div style="font-size:13px; font-weight:800;">Sunita Devi, 67 F</div>
+                  <div style="font-size:11px; color:#C62828; font-weight:600; margin:4px 0;">Chest pain, difficulty
+                    breathing</div>
+                  <button
+                    style="background:#E53935; color:#fff; border:none; padding:8px 12px; border-radius:8px; font-size:11px; font-weight:700; margin-top:8px; width:100%;">Respond
+                    Immediately</button>
+                </div>
+
+                <!-- Patient Queue -->
+                <div style="display:flex; justify-content:space-between; margin-bottom:8px;">
+                  <h4 id="trans-queue" style="font-size:13px; font-weight:800;">👨‍👩‍👧 Next in Queue</h4>
+                </div>
+
+                <div class="patient-card click-card" onclick="showDoctorScreen('patient')"
+                  style="background:#fff; border-radius:12px; padding:12px; display:flex; align-items:center; gap:12px; box-shadow:0 2px 8px var(--shadow); border-left:4px solid var(--danger); cursor:pointer;">
+                  <div
+                    style="font-size:24px; width:44px; height:44px; background:#FFEBEE; border-radius:50%; display:flex; align-items:center; justify-content:center;">
+                    👩</div>
+                  <div style="flex:1;">
+                    <div style="font-size:13px; font-weight:800;">Priya Sharma, 34 F</div>
+                    <div
+                      style="font-size:11px; color:var(--text-secondary); margin:2px 0; white-space:nowrap; overflow:hidden; text-overflow:ellipsis; max-width:140px;">
+                      High fever 103°F, severe body ache...</div>
+                    <div style="font-size:9px; font-weight:700; color:var(--danger);">HIGH URGENCY · Wait: 18 min</div>
+                  </div>
+                  <i class="fa-solid fa-arrow-right" style="color:var(--primary);"></i>
+                </div>
+              </div>
+            </div>
+
+            <!-- SCREEN: PATIENT PROFILE & AI -->
+            <div id="screen-patient" class="demo-screen" style="background:var(--bg); padding:0; overflow-y:auto;">
+              <div style="background:#0D47A1; color:#fff; padding:16px 16px 20px;">
+                <button onclick="showDoctorScreen('home')"
+                  style="background:transparent; border:none; color:#fff; font-size:14px; margin-bottom:12px;"><i
+                    class="fa-solid fa-arrow-left"></i></button>
+                <div style="display:flex; align-items:center; gap:12px;">
+                  <div
+                    style="font-size:28px; width:50px; height:50px; background:rgba(255,255,255,0.2); border-radius:50%; display:flex; align-items:center; justify-content:center;">
+                    👩</div>
+                  <div>
+                    <div style="font-size:16px; font-weight:800;">Priya Sharma</div>
+                    <div style="font-size:11px; opacity:0.8;">34 yrs · Female · TN</div>
+                  </div>
+                </div>
+              </div>
+
+              <div style="padding:16px;">
+                <div
+                  style="background:#fff; border-radius:12px; padding:12px; box-shadow:0 2px 8px var(--shadow); margin-bottom:16px;">
+                  <div style="font-size:10px; font-weight:700; color:var(--primary); margin-bottom:8px;">REPORTED
+                    SYMPTOMS</div>
+                  <div
+                    style="background:var(--bg); border-left:3px solid var(--primary); padding:8px; border-radius:6px; font-size:11px; font-style:italic; color:var(--text-secondary); margin-bottom:8px;">
+                    "Mujhe 3 din se tez bukhar hai - 103 degree tak..."
+                  </div>
+                  <div style="font-size:12px; font-weight:600;">High fever 103°F for 3 days, full body ache, nausea.
+                  </div>
+                </div>
+
+                <div
+                  style="background:linear-gradient(135deg, #E3F2FD, #FFFFFF); border:1.5px solid #BBDEFB; border-radius:12px; padding:12px; margin-bottom:16px;">
+                  <div style="display:flex; justify-content:space-between; align-items:center; margin-bottom:8px;">
+                    <span style="font-size:11px; font-weight:800; color:#1976D2;"><i class="fa-solid fa-robot"></i> AI
+                      ANALYSIS (Gemini)</span>
+                  </div>
+                  <p style="font-size:12px; color:var(--text-primary); line-height:1.5; margin-bottom:10px;">
+                    3-day high-grade fever with myalgia and nausea. Pattern strongly consistent with <strong>Dengue
+                      Fever</strong> given geographic prevalence.
+                  </p>
+                  <div
+                    style="background:#fff; padding:8px; border-radius:8px; display:flex; align-items:center; justify-content:space-between; border:1px solid #FFCDD2;">
+                    <span style="font-size:10px; font-weight:700;">RISK LEVEL</span>
+                    <span style="font-size:11px; font-weight:800; color:var(--danger);">HIGH (72%)</span>
+                  </div>
+                </div>
+
+                <div style="display:grid; grid-template-columns:1fr 1fr; gap:10px;">
+                  <button onclick="showDoctorScreen('call')" class="btn-primary"
+                    style="background:var(--primary); display:flex; flex-direction:column; align-items:center; justify-content:center; padding:16px; gap:8px;"><i
+                      class="fa-solid fa-video" style="font-size:20px;"></i> Start Call</button>
+                  <button onclick="showDoctorScreen('prescription')" class="btn-primary"
+                    style="background:#F57F17; display:flex; flex-direction:column; align-items:center; justify-content:center; padding:16px; gap:8px;"><i
+                      class="fa-solid fa-pills" style="font-size:20px;"></i> Write Rx</button>
+                </div>
+              </div>
+            </div>
+
+            <!-- SCREEN: VIDEO CALL -->
+            <div id="screen-call" class="demo-screen"
+              style="background:#111827; padding:0; height:100%; border-radius:30px; overflow:hidden;">
+              <div
+                style="position:absolute; top:16px; left:16px; right:16px; display:flex; justify-content:space-between; z-index:10;">
+                <button onclick="showDoctorScreen('patient')"
+                  style="background:transparent; border:none; color:#fff; font-size:18px;"><i
+                    class="fa-solid fa-chevron-down"></i></button>
+                <div
+                  style="background:var(--danger); color:#fff; font-size:10px; font-weight:800; padding:4px 10px; border-radius:12px; display:flex; align-items:center; gap:6px;">
+                  <div style="width:6px;height:6px;background:#fff;border-radius:50%;"></div> LIVE 02:44
+                </div>
+              </div>
+
+              <!-- Main Video (Patient) -->
+              <div
+                style="height:100%; display:flex; flex-direction:column; align-items:center; justify-content:center;">
+                <div
+                  style="font-size:72px; width:120px; height:120px; background:linear-gradient(#2A4A6B, #0D47A1); border-radius:50%; display:flex; align-items:center; justify-content:center; border:4px solid rgba(255,255,255,0.2);">
+                  👩</div>
+                <div style="color:#fff; font-size:16px; font-weight:700; margin-top:12px;">Priya Sharma</div>
+              </div>
+
+              <!-- PiP Video (Doctor) -->
+              <div
+                style="position:absolute; top:70px; right:16px; width:70px; height:100px; background:#1F2937; border-radius:12px; border:2px solid rgba(255,255,255,0.4); display:flex; flex-direction:column; align-items:center; justify-content:center; color:#fff;">
+                <i class="fa-solid fa-user-doctor" style="font-size:28px;"></i>
+                <div style="font-size:9px; margin-top:4px; font-weight:700;">You</div>
+              </div>
+
+              <!-- Controls -->
+              <div
+                style="position:absolute; bottom:0; left:0; width:100%; background:rgba(17,24,39,0.9); padding:24px 16px; display:flex; justify-content:space-evenly;">
+                <div
+                  style="display:flex; flex-direction:column; align-items:center; gap:6px; color:#fff; cursor:pointer;">
+                  <div
+                    style="width:40px; height:40px; background:rgba(255,255,255,0.2); border-radius:50%; display:flex; align-items:center; justify-content:center;">
+                    <i class="fa-solid fa-microphone-slash"></i>
+                  </div>
+                  <span style="font-size:9px;">Muted</span>
+                </div>
+                <div
+                  style="display:flex; flex-direction:column; align-items:center; gap:6px; color:#fff; cursor:pointer;"
+                  onclick="showDoctorScreen('prescription')">
+                  <div
+                    style="width:50px; height:50px; background:var(--danger); border-radius:50%; display:flex; align-items:center; justify-content:center; font-size:20px; box-shadow:0 4px 12px rgba(229,57,53,0.4);">
+                    <i class="fa-solid fa-phone-slash"></i>
+                  </div>
+                </div>
+                <div
+                  style="display:flex; flex-direction:column; align-items:center; gap:6px; color:#fff; cursor:pointer;">
+                  <div
+                    style="width:40px; height:40px; background:rgba(255,255,255,0.2); border-radius:50%; display:flex; align-items:center; justify-content:center;">
+                    <i class="fa-solid fa-pen-to-square"></i>
+                  </div>
+                  <span style="font-size:9px;">Notes</span>
+                </div>
+              </div>
+            </div>
+
+            <!-- SCREEN: PRESCRIPTION -->
+            <div id="screen-prescription" class="demo-screen" style="background:var(--bg); padding:0; overflow-y:auto;">
+              <div
+                style="background:#fff; padding:16px; display:flex; align-items:center; gap:12px; border-bottom:1px solid var(--divider);">
+                <i class="fa-solid fa-arrow-left" onclick="showDoctorScreen('patient')"
+                  style="cursor:pointer; font-size:16px;"></i>
+                <h3 style="font-size:16px; font-weight:800;">Digital Rx</h3>
+              </div>
+              <div style="padding:16px;">
+                <div
+                  style="background:var(--primary); color:#fff; padding:10px 12px; border-radius:10px; display:flex; align-items:center; justify-content:space-between; margin-bottom:16px;">
+                  <span style="font-size:12px; font-weight:700;">Patient: Priya Sharma</span>
+                  <span style="font-size:10px; opacity:0.8;">#4821</span>
+                </div>
+
+                <div
+                  style="background:#fff; padding:16px; border-radius:12px; box-shadow:0 2px 8px var(--shadow); margin-bottom:16px;">
+                  <label class="input-label" style="font-size:11px;">Diagnosis</label>
+                  <input type="text" value="Dengue Fever (Probable)"
+                    style="width:100%; padding:10px; border:1px solid var(--divider); border-radius:8px; font-family:inherit; font-size:13px; font-weight:600; margin-bottom:16px;">
+
+                  <div style="border:1.5px dashed var(--divider); padding:12px; border-radius:10px;">
+                    <div style="font-size:10px; font-weight:800; color:var(--primary); margin-bottom:8px;">MEDICINE 1
+                    </div>
+                    <label class="input-label" style="font-size:11px;">Medicine Name</label>
+                    <input type="text" value="Paracetamol 500mg"
+                      style="width:100%; padding:8px; border:1px solid var(--divider); border-radius:8px; font-family:inherit; font-size:12px; font-weight:600; margin-bottom:10px;">
+                    <div style="display:flex; gap:10px;">
+                      <div style="flex:1;">
+                        <label class="input-label" style="font-size:11px;">Duration</label>
+                        <input type="text" value="5 days"
+                          style="width:100%; padding:8px; border:1px solid var(--divider); border-radius:8px; font-family:inherit; font-size:12px;">
+                      </div>
+                      <div style="flex:1;">
+                        <label class="input-label" style="font-size:11px;">Frequency</label>
+                        <div style="display:flex; gap:4px;">
+                          <div
+                            style="background:var(--bg); border:1px solid var(--primary); padding:6px 10px; border-radius:6px; font-size:10px; font-weight:700;">
+                            OD</div>
+                          <div
+                            style="background:var(--primary); color:#fff; padding:6px 10px; border-radius:6px; font-size:10px; font-weight:700;">
+                            BD</div>
+                        </div>
+                      </div>
+                    </div>
+                  </div>
+                </div>
+
+                <div id="rx-status-btn" onclick="sendPrescription()"
+                  style="background:var(--primary); color:#fff; text-align:center; padding:14px; border-radius:12px; font-size:14px; font-weight:800; cursor:pointer; box-shadow:0 4px 12px rgba(21, 101, 192, 0.3);">
+                  <i class="fa-solid fa-paper-plane" style="margin-right:6px;"></i> Send Rx to Patient
+                </div>
+              </div>
+            </div>
+
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- SCREENS GALLERY -->
+  <section id="screens" style="background:var(--bg);">
+    <div class="section-inner">
+      <h2 class="section-title">Designed for Desktop & Mobile</h2>
+      <p class="section-sub">Cross-platform capabilities. Access the dashboard from anywhere.</p>
+
+      <div class="screens-grid">
+        <div class="screen-card">
+          <div class="screen-top">
+            <div class="scr-icon" style="background:#E3F2FD; color:#1565C0;">☁️</div>
+            <div>
+              <h4>Cloud Synced</h4>
+              <p>Auto-sync offline consultations</p>
+            </div>
+          </div>
+        </div>
+        <div class="screen-card">
+          <div class="screen-top">
+            <div class="scr-icon" style="background:#E8F5E9; color:#2E7D32;">⚕️</div>
+            <div>
+              <h4>Pharmacy Link</h4>
+              <p>Auto-forward to nearest clinic</p>
+            </div>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <footer>
+    <div class="footer-logo"><img src="vkp-logo.png" alt="VKP Logo"
+        style="height:28px; margin-right:10px; border-radius:4px; vertical-align:middle;">HealthConnect Doctor <span
+        style="font-size:14px; opacity:0.8; font-weight:400;">by VKP Groups</span></div>
+    <p>Telemedicine infrastructure designed and developed by VKP Groups, democratizing healthcare access across rural
+      India.</p>
+    <div class="footer-divider"></div>
+
+    <div class="made-by-vkp">
+      <span class="made-by-label">PROUDLY DEVELOPED BY</span>
+      <div class="vkp-brand">
+        <img src="vkp-logo.png" alt="VKP Group Logo" class="vkp-logo">
+        <div class="vkp-text">
+          <span class="vkp-name">VKP GROUP</span>
+          <span class="vkp-tagline">ONE VISION. EVERY DOMAIN, LIMITLESS IMPACT.</span>
+        </div>
+      </div>
+    </div>
+  </footer>
+
+  <!-- TOAST -->
+  <div id="toast" class="toast"></div>
+
+  <script src="script.js"></script>
+</body>
+
+</html>
